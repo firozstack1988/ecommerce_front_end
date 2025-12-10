@@ -1,0 +1,91 @@
+body {
+  margin: 0;
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', 'Oxygen',
+    'Ubuntu', 'Cantarell', 'Fira Sans', 'Droid Sans', 'Helvetica Neue',
+    sans-serif;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+code {
+  font-family: source-code-pro, Menlo, Monaco, Consolas, 'Courier New',
+    monospace;
+}
+
+/* Grid container */
+.image-grid {
+  display: flex !important;           /* ensure flex layout */
+  flex-wrap: wrap !important;         /* wrap rows */
+  justify-content: center !important; /* center horizontally */
+  gap: 20px !important;
+  margin: 30px 0 !important;
+}
+
+/* Individual product card */
+.image-card {
+  width: 250px !important;
+  padding: 10px !important;
+  border-radius: 10px !important;
+  background: #fff !important;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.1) !important;
+  display: flex !important;
+  flex-direction: column !important;
+  align-items: center !important;
+}
+
+/* Product image */
+.image-card img {
+  width: 100% !important;
+  height: 180px !important;
+  object-fit: cover !important;
+  border-radius: 8px !important;
+  display: block !important;
+}
+
+/* Input and select fields */
+.input-field {
+  width: 80% !important;
+  margin: 5px 0 !important;
+  padding: 5px !important;
+  border-radius: 5px !important;
+  border: 1px solid #ccc !important;
+  font-size: 0.9rem !important;
+  box-sizing: border-box !important;
+}
+
+/* Request button */
+.request-btn {
+  margin-top: 5px !important;
+  padding: 6px 12px !important;
+  background-color: #007bff !important;
+  color: #fff !important;
+  border: none !important;
+  border-radius: 5px !important;
+  cursor: pointer !important;
+  font-size: 0.9rem !important;
+  transition: background 0.2s ease !important;
+}
+
+.request-btn:hover {
+  background-color: #0056b3 !important;
+}
+
+/* Optional: make dashboard content responsive */
+@media (max-width: 768px) {
+  .image-card {
+    width: 45% !important; /* 2 items per row on tablet */
+  }
+}
+
+@media (max-width: 480px) {
+  .image-card {
+    width: 90% !important; /* 1 item per row on mobile */
+  }
+}
+
+.product-price {
+  font-weight: bold;
+  font-size: 1.1rem;
+  color: #28a745;  
+  margin: 5px 0;
+}
