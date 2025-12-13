@@ -53,6 +53,10 @@ function userAdd(){
 function changePassword(){
     navigat("/UserPassChange"); 
 }
+
+function paymentRequestList(){
+    navigat("/payment-requests");
+}
     return(
         <div>
         <nav className="navbar navbar-expand-lg navbar-dark bg-primary">
@@ -61,6 +65,9 @@ function changePassword(){
         
         <NavDropdown title="Add member">
             <NavDropdown.Item onClick={userAdd}> Add Member</NavDropdown.Item>
+        </NavDropdown>
+        <NavDropdown title="Payment Request">
+            <NavDropdown.Item onClick={paymentRequestList}> Payment Request List</NavDropdown.Item>
         </NavDropdown>
         
         <NavDropdown title="User Setting">

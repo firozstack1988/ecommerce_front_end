@@ -43,6 +43,7 @@ const PaymentRequestList = () => {
               <th>#</th>
               <th>Member Id</th>
               <th>Amount</th>
+              <th>Tran Id</th>
               <th>Status</th>
               <th>Requested On</th>
               <th>Action</th>
@@ -55,6 +56,7 @@ const PaymentRequestList = () => {
                   <td>{index + 1}</td>
                   <td>{req.user_id}</td>
                   <td>BDT {req.total_amount}</td>
+                  <td>{req.tranx_id}</td>
                   <td>
                     <span
                       className={`badge ${
