@@ -9,6 +9,7 @@ const PaymentRequestList = () => {
 
   const [requests, setRequests] = useState([]);
   const [loading, setLoading] = useState(true);
+  const loginUser = localStorage.getItem("loggedUser");
 
   // Fetch payment request list
   useEffect(() => {

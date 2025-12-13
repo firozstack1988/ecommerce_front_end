@@ -75,7 +75,7 @@ const MemberDashboard = () => {
       .then((res) => {
         console.log("Server response:", res.data);
         Swal.fire("Payment request sent successfully!");
-        navigate("/payment-requests");
+        navigate("/payment-request-invoice");
       })
       .catch((err) => {
         console.error("Error response:", err.response?.data || err.message);
