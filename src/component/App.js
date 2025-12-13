@@ -12,7 +12,7 @@ import UserList from './userList';
 import EditUser from './editUser';
 import AdminDashboard from './adminDashboard';
 import AdminNavbar from './adminNavbar';
-
+import PaymentRequestList from "./PaymentRequestList";
 
 function App() {
   return (
@@ -28,6 +28,7 @@ function App() {
           <Route exact path="/userPassChange" element={<UserPassChange/>}/>
           <Route exact path="/adminDashboard/:id" element={<AdminDashboard/>}/>
           <Route exact path="/memberDashboard/:id" element={<MemberDashboard/>}/>
+          <Route path="/payment-requests" element={<PaymentRequestList />} />
           
           <Route exact path="/" element={<Login />} />
         </Routes>
